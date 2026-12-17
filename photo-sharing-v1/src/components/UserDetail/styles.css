@@ -1,0 +1,5 @@
+.detail-loading { display: grid; place-items: center; min-height: 240px; }
+.profile-hero { display: flex; align-items: center; gap: 20px; margin-top: 18px; }
+.profile-avatar { width: 86px !important; height: 86px !important; background: linear-gradient(135deg,#91aaff,#d7e0ff) !important; color: #253d80 !important; font-size: 28px !important; font-weight: 800 !important; }
+.profile-label { color: #8993a8; letter-spacing: 1px; font-size: 11px !important; font-weight: 800 !important; margin-bottom: 5px !important; }
+@media(max-width:600px){ .profile-hero { align-items: flex-start; flex-direction: column; } }
